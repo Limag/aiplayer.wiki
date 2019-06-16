@@ -12,12 +12,15 @@ The Project consist of two parts.
 * In Dialogflow find the **Export and Import** menu and import the `PlayerDemo_example.com.zip`
 * Find the menu Fulfilment (left side) replace **URL** with your setup
 
-
 # Testing
 * In Dialogflow, click **See how it works in Google Assistant**
 * Every communication between Dialogflow and the PHP code will be logged in the `log` directory. Use it for trouble shooting
 * A playlist name is a name of a directory below the `mp3` directory in your web space. The project provides two test playlists (**pl1** and **playlist2**) for the first tests.
 * The order of playing is the alphabetical order (That's why the names in the test playlists starting with a number).
+
+# Security
+* Rename the directory `aiplayer` to something hard to guess. This directory is the "password" to your MP3 files!
+* Rename it in Dialogflow, Fulfilment, URL accordingly
 
 # Problems
 * See https://stackoverflow.com/questions/56485464/actions-on-google-how-change-audio-volume-while-an-action-streams-mp3
