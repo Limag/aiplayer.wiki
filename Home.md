@@ -15,7 +15,7 @@ The Project consist of two parts.
 # Testing
 * In Dialogflow, click **See how it works in Google Assistant**
 * Every communication between Dialogflow and the PHP code will be logged in the `aiplayer/log` directory of the web space. Use it for trouble shooting. 
-* A playlist name is a name of a directory below the `mp3` directory in your web space. The project provides two test playlists (**pl1** and **playlist2**) for the first tests.
+* A playlist name is a name of a directory below the `aiplayer/mp3` directory in your web space. The project provides two test playlists (**pl1** and **playlist2**) for the first tests.
 * The order of playing is the alphabetical order (That's why the names in the test playlists starting with a number).
 
 # Security
