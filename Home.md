@@ -27,7 +27,7 @@ The Project consist of two parts.
 
    **This is the show stopper at the moment!**
 * The Dialogflow test console seems to have a bug. If you select a **Speaker** as Test Surface you will get unexpected [EN: _Sorry, something went wrong. When you're ready, give it another try._], [DE:_Ein Fehler ist aufgetreten. Versuche es noch einmal, wenn du bereit bist._]  answers from time to time. Workaround is to use Surface **Phone**. On real devices, this isn't an issue.
-* There is no feedback between Dialogflow (detecting the playlist name) and the PHP (knowing the playlist names). Workaround is to use simple names, using natural language words.
+* There is no feedback between Dialogflow (detecting the playlist name) and the PHP (knowing the playlist names). Therefore it is hard to correct misunderstood playlist names. Workaround is to use simple names, using natural language words.
 * Google regulates the deployment strongly, which means you can only use this in private as "Alpha version". There is no simple way to provide the Action to somebody else with a simple setup procedure for the own server.
 * The `actions_intent_MEDIA_STATUS`, which triggers the next title, will be send if the previous title ends. So you have no chance to fade between titles. You can just play one title after another. 
 
