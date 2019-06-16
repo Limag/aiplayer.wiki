@@ -1,12 +1,12 @@
 # Installation
-**Note: The Action was created in German (DE). Maybe you get some trouble, using a different language.**
+**Note: The Action was created in German (DE). Maybe you get issues, using a different language.**
 
 The Project consist of two parts.
 ## Part 1, PHP Source
 * Copy the `aiplayer` folder to your public web space. The web space must be reachable from the public internet via HTTPS! (Google for **Action Fulfillment** for more information)
 * Look at the `config.php` and setup the paths to your web space
 
-## Part 2, DialogFlow
+## Part 2, Dialogflow
 * Open https://console.actions.google.com
 * Create a new Action and find somewhere the button **Edit in Dialogflow**
 * In Dialogflow find the **Export and Import** menu and import the `PlayerDemo_example.com.zip`
